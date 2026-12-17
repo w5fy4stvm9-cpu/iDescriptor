@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [iDescriptor](https://github.com/iDescriptor) project's [iDescriptor](https://github.com/iDescriptor/iDescriptor). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original AGPL-3.0 license is kept unchanged.
+
 <p align="center" style="text-align: center">
   <img src="./packaging/shared/resources/app-icon/icon.png" width="25%"><br/>
 </p>
